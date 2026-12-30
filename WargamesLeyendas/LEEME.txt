@@ -1,0 +1,27 @@
+WARGAMES LEYENDAS 1.0.0
+Creado por Don Arequipa - Líder de la Comunidad Wargames
+
+La guía de las armas legendarias, paso a paso, dentro del juego (WoW 3.3.5a).
+Junta WG Legendarios y WG Forja de Leyendas en un solo addon y trae solo el progreso de los dos.
+
+LEYENDAS
+Agonía de Sombras, Val'anyr, Viento Furioso, Sulfuras, Gujas de Azzinoth y Thori'dal.
+Atiesh también está, por si tu servidor abre la Naxxramas antigua: en 3.3.5 no se puede conseguir.
+
+CÓMO SE USA
+/wgl (o /wgf, o /leyendas) abre la guía. También el botón del minimapa; con clic derecho sale el rastreador.
+- Guía: elige el arma y pulsa «Voy a por esta». Cada círculo es un paso: verde hecho, naranja el que toca.
+  Los pasos se marcan solos con tus misiones y objetos. Lo que el juego no deja ver, lo marcas con un clic.
+- Semana: qué bandas te sirven, si estás guardado y cuántas semanas te faltan a tu ritmo.
+- Compañeros: quién de tu grupo, tu hermandad y la comunidad va a por una leyenda y qué necesita.
+- Personajes: el progreso de todos los tuyos.
+
+EN COMBATE
+Infusión profana, de sangre, de escarcha y Yogg-Saron: energía, mordiscos, alientos y avisos grandes.
+Avisa si entras a pelear en la Ciudadela sin Filo de las Sombras cuando te hace falta.
+Al abrir un botín con un fragmento o una sangre, te dice quién lo necesita.
+
+COMANDOS
+/wgl seguir · semana · hermandad · personajes · ajustes · siguiente · ok · atras · avisar · compra · actualizar · centrar
+
+El progreso se comparte sin que salga nada en el chat y se puede apagar en Ajustes.

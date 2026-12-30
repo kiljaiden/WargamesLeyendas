@@ -1,0 +1,21 @@
+## Interface: 30300
+## Title: Wargames |cffff8000Leyendas|r
+## Notes: Step by step guide for every legendary weapon, with combat help, weekly plan and guild progress. /wgl
+## Notes-esES: Guía de las armas legendarias paso a paso, con ayuda en combate, plan semanal y progreso de tu hermandad. /wgl
+## Notes-esMX: Guía de las armas legendarias paso a paso, con ayuda en combate, plan semanal y progreso de tu hermandad. /wgl
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.0
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+## SavedVariables: WGLeyendasDB
+## SavedVariablesPerCharacter: WGLeyendasPJ
+## OptionalDeps: WGForja, WGLegendarios, LibSharedMedia-3.0, SharedMedia, JaidenUI
+
+Canal.lua
+Letra.lua
+Datos.lua
+Nucleo.lua
+Combate.lua
+Red.lua
+UI\Piezas.lua
+UI\Rastreador.lua
+UI\Ventana.lua
